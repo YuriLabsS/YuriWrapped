@@ -35,3 +35,16 @@ YuriWrapped se encuentra en desarrollo activo. Las sugerencias de la comunidad s
 ---
 
 Hecho para la comunidad Yuri/GL. 💜
+## 🔒 Información legal
+
+YuriWrapped es una aplicación gratuita de código propietario.
+
+- [Licencia del proyecto](./LICENSE)
+- [Política de privacidad](./PRIVACY.md)
+- [Condiciones de uso](./TERMS.md)
+
+La disponibilidad pública del código fuente no implica una autorización general para su redistribución o explotación comercial.
+
+Copyright © 2026 YuriLabsS. Todos los derechos reservados.
+
+Hecho para la comunidad Yuri/GL. 💜
