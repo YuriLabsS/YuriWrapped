@@ -1,30 +1,37 @@
-# YuriWrapped — Beta 1.0.0
+# 🌸 YuriWrapped
 
-## Uso
-Descarga index.html y ábrelo en Chrome o Edge. En móvil se recomienda acceder por GitHub Pages. No requiere cuenta. Registra obras en Mi biblioteca y actualiza su progreso y fechas. Consulta Estadísticas, genera un Wrapped, personaliza su aspecto y exporta tarjetas PNG. Consulta Logros y crea desafíos. En Configuración puedes exportar una copia JSON; guárdala antes de cambiar de navegador, dirección web o versión. Los datos son locales y no se sincronizan entre dispositivos.
+Tu universo Yuri/GL, tus historias, tus estadísticas.
 
-## Publicación
-Crea un repositorio público en GitHub, sube index.html a la rama main. En Settings > Pages selecciona Deploy from a branch, main y / (root). Abre la dirección que GitHub indique y comprueba la aplicación antes de compartirla.
+**YuriWrapped** es una aplicación gratuita dedicada exclusivamente a la comunidad Yuri/GL, diseñada para organizar, descubrir y celebrar tus hábitos de lectura y entretenimiento.
 
-## Pruebas beta
-- Crear, editar, eliminar una obra de prueba; actualizar progreso y fechas.
-- Comprobar estadísticas con cantidades conocidas.
-- Generar Wrapped, probar velocidades, pausa y navegación táctil.
-- Guardar historial, cambiar idioma y comparar períodos.
-- Exportar PNG en los tres tamaños.
-- Desbloquear un logro y crear un desafío.
-- Exportar JSON y restaurarlo en un perfil de navegador de prueba; verificar todos los datos.
-- Recargar y comprobar persistencia; probar temas e idiomas.
-- Probar PC y móvil, y uso sin conexión con el HTML local.
+## ✨ Funcionalidades
 
-## Reporte de errores
-Dispositivo y sistema:
-Navegador y versión:
-Versión de YuriWrapped:
-Pasos para reproducir:
-Resultado esperado:
-Resultado observado:
-Captura opcional (sin datos privados):
+- 📚 Biblioteca personal de obras Yuri/GL.
+- 📊 Estadísticas detalladas de consumo.
+- 🎬 Wrapped animado y personalizado.
+- 💜 Personalidades Yuri.
+- 🎨 Temas y estilos visuales.
+- 📸 Exportación de resultados en imágenes.
+- 📅 Historial y comparaciones.
+- 🏆 Logros e insignias coleccionables.
+- 🎯 Desafíos y objetivos personales.
 
-## Aviso
-Versión candidata sin validación funcional completa. No borres tus datos originales. No compartas copias JSON personales en Discord.
+## 🔒 Privacidad
+
+No requiere registro ni suscripciones. Tus datos se almacenan localmente en tu navegador y puedes realizar copias de seguridad.
+
+## 🌐 Disponibilidad
+
+- Computadoras y dispositivos móviles.
+- Español e inglés.
+- Completamente gratuito.
+
+## 🚧 Estado del proyecto
+
+**Versión 1.0.0 Beta**
+
+YuriWrapped se encuentra en desarrollo activo. Las sugerencias de la comunidad son bienvenidas.
+
+---
+
+Hecho para la comunidad Yuri/GL. 💜
